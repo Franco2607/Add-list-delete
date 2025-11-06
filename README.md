@@ -42,3 +42,4 @@ node tarea-cli.js eliminar <id>
   "actualizado_en": "2025-11-06T15:30:00.000Z"
 }
 
+"# Agregar lista-eliminar" 
