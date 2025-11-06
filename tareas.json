@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "descripcion": "Comprar pan",
+    "estado": "todo",
+    "creado_en": "2025-11-06T21:55:24.668Z",
+    "actualizado_en": "2025-11-06T21:55:24.669Z"
+  },
+  {
+    "id": 2,
+    "descripcion": "Lavar la ropa",
+    "estado": "todo",
+    "creado_en": "2025-11-06T21:55:24.713Z",
+    "actualizado_en": "2025-11-06T21:55:24.714Z"
+  },
+  {
+    "id": 3,
+    "descripcion": "Comprar pan",
+    "estado": "todo",
+    "creado_en": "2025-11-06T21:55:25.436Z",
+    "actualizado_en": "2025-11-06T21:55:25.436Z"
+  },
+  {
+    "id": 4,
+    "descripcion": "Lavar la ropa",
+    "estado": "todo",
+    "creado_en": "2025-11-06T21:55:25.480Z",
+    "actualizado_en": "2025-11-06T21:55:25.481Z"
+  },
+  {
+    "id": 5,
+    "descripcion": "Comprar pan",
+    "estado": "todo",
+    "creado_en": "2025-11-06T22:02:45.072Z",
+    "actualizado_en": "2025-11-06T22:02:45.073Z"
+  },
+  {
+    "id": 6,
+    "descripcion": "Lavar la ropa",
+    "estado": "todo",
+    "creado_en": "2025-11-06T22:02:45.118Z",
+    "actualizado_en": "2025-11-06T22:02:45.119Z"
+  }
+]
